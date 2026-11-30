@@ -13,5 +13,5 @@ function hyoji17(){
     document.timer17.moji17.value = "";
   }
   //setTimeout()を含む関数を呼び出す
-  setTimeout("hyouji17()",1000);
+  setTimeout("hyoji17()",1000);
 }
