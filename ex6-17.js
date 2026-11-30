@@ -14,4 +14,4 @@ function hyoji17(){
   }
   //setTimeout()を含む関数を呼び出す
   setTimeout("hyouji17()",1000);
-}
+}-
