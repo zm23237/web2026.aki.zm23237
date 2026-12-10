@@ -1,4 +1,4 @@
-function bmi(){
+function bmi73(){
   var x = document.getElementById('input731').value;
   var y = document.getElementById('input732').value;
 
