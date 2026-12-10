@@ -1,4 +1,8 @@
-// 身長をcmからmに変換
+function bmi710(){
+  var x = document.getElementById('input7101').value;
+  var y = document.getElementById('input7102').value;
+
+  // 身長をcmからmに変換
   var height = x / 100;
 
   // BMIを計算
