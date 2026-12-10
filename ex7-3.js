@@ -1,6 +1,6 @@
 function bmi(){
-  var x = document.getElementById('input1').value;
-  var y = document.getElementById('input2').value;
+  var x = document.getElementById('input731').value;
+  var y = document.getElementById('input732').value;
 
   // 身長をcmからmに変換
   var height = x / 100;
