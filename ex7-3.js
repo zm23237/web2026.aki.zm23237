@@ -10,4 +10,4 @@ function bmi73(){
 
   // 小数点第2位まで表示
   alert("あなたのBMIは " + result.toFixed(2) + " です。");
-}　
+}
